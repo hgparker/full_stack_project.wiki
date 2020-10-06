@@ -16,4 +16,4 @@ MVPs are the features necessary for a minimum viable product. Stack Overflow all
 
 ### 7. Host on Heroku (8/19/2020)
 
-### BONUS options (8/23/25): Question Categories, Comments on Questions, Polymorphic Up/Down Votes: Questions, Answer, Comments, Code snippets in answers, etc.
+### BONUS options (8/23/25): Question Categories, Comments on Questions, Polymorphic Up/Down Votes: Questions, Answer, Comments, Code snippets in answers, approvals of answers, etc.
