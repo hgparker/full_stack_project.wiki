@@ -1,3 +1,4 @@
-Welcome to __________, a clone of Stack Overflow.
+Welcome to Hal's Full Stack Stack Overflow Shack!
 
-Here are some useful sub-pages in the wiki:
++ [MVP list](mvp-list)
++ [Schema](schema)
