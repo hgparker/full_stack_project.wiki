@@ -63,8 +63,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Question body cannot be blank"],
+    questionForm: ["Question body cannot be blank"],
   },
-  session: {current_user_id: 25 }
+  session: {currentUserId: 25 }
 }
 ```
