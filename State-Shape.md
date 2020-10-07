@@ -22,28 +22,28 @@
     answers: {
       1: {
         id: 1,
-        questionId: 9
-        body: "..."
+        questionId: 9,
+        body: "...",
         authorId: 11,
       },
       2: {
         id: 2,
-        questionId: 9
-        body: "..."
+        questionId: 9,
+        body: "...",
         authorId: 12,
       },
     },
     comments: {
       1: {
         id: 1,
-        answerId: 9
-        body: "..."
+        answerId: 9,
+        body: "...",
         authorId: 11,
       },
       2: {
         id: 2,
-        answerId: 9
-        body: "..."
+        answerId: 9,
+        body: "...",
         authorId: 12,
       },
     },
