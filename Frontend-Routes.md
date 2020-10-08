@@ -13,5 +13,5 @@
     + `AnswerIndexItem`
       + `CommentIndex`
         + `CommentIndexItem`
-      + 'AddCommentForm`
+      + `AddCommentForm`
   + `AddAnswerForm`
