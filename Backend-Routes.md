@@ -4,7 +4,7 @@
 
 + `GET /` `StaticPagesController#root`
 
-## API Endpoints (this part copied from template)
+## API Endpoints
 
 Note: (a) no user index...we don't need it or want it (as yet).
 
