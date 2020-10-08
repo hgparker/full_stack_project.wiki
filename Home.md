@@ -5,3 +5,4 @@ Welcome to Hal's Full Stack Stack Overflow Shack!
 + [State](State-Shape)
 + [Backend Routes](Backend-Routes)
 + [Frontend Routes](Frontend-Routes)
++ [Component Hierarchy](Component-Hierarchy)
