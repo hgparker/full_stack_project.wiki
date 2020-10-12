@@ -22,15 +22,16 @@ Note: (a) the interpretation of index as get all may be controversial; a differe
 + `GET /api/questions/:id` - get a specific question
 + `POST /api/questions` - creates a question
 + `DELETE /api/questions/:id` - delete a question
++ `PATCH /api/questions/:id` - update a question
 
-Note: (a) there is no general index for answers -- rather, the index is up to question; (b) there is no show for answers (or for comments), for there is no use-case in which only a1 to q1 would be required, and not also a2 to q1, a3 to q1, etc. -- if we need a1-ak to q1, why not fetch them all at once? (c) I have included no update or delete for questions -- this is provisional, perhaps they should be included.
+Note: (a) there is no general index for answers -- rather, the index is up to question; (b) there is no show for answers (or for comments), for there is no use-case in which only a1 to q1 would be required, and not also a2 to q1, a3 to q1, etc. -- if we need a1-ak to q1, why not fetch them all at once? This is what the questions show does -- it gets all answers and all comments to those answers.
 
 ### `answers`
-+ `GET /api/questions/:id/answers` - gets the answers to a specific question
 + `POST /api/questions/:id/answers` - creates an answer to a specific question
++ `PATCH /api/answers/:id` - updates a specific answer
++ `DELETE /api/answers/:id/answers` - deletes an answer
 
-Note: (a) comments are up to answer; (b)/(c) as above, mutatis mutandis; (d) note the simplified rounting as opposed to doubly nested -- I assume that's better.
+Note: (a) comments are up to answer; (b)/(c) as above, mutatis mutandis; (d) note the simplified routing as opposed to doubly nested -- I assume that's better.
 
 ### `comments`
-+ `GET /api/answers/:id/comments` - gets the comments to a specific answer
 + `POST /api/answers/:id/comments` - creates a comment to a specific answer
