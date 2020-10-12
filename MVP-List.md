@@ -12,10 +12,13 @@ MVPs are the features necessary for a minimum viable product. Stack Overflow all
 * Question Index
 * Question Show
 * Add Question Form
+* Edit Question Form
 
 (4) Users can answer questions that show up on  site. (8/15/2020)
 * Answers visible
 * Add Answer Form
+* Delete Answer Button
+* Edit Answer Button and Form
 
 (5) Users can upvote/downvote answers to questions. (8/15/2020)
 * Vote display
