@@ -4,7 +4,7 @@ MVPs are the features necessary for a minimum viable product. Stack Overflow all
 
 (1) Host on Heroku (8/19/2020)
 
-(2) User auth.
+(2) User auth. (8/13/2020)
 * Account creation
 * Login
 
