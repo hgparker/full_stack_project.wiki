@@ -2,7 +2,7 @@
 
 ## HTML
 
-+ `GET /` `StaticPagesController#root`
++ `GET /` `static#root`
 
 ## API Endpoints
 
