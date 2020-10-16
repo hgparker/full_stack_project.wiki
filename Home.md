@@ -1,4 +1,6 @@
-Welcome to Hal's Full Stack Stack Overflow Shack!
+Welcome to Hal's Full Stack Stack Overflow Shack! 
+
+Live link = https://babka-overflow.herokuapp.com/#/
 
 + [MVP List](MVP-List)
 + [Schema](Schema)
