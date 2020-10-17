@@ -62,8 +62,8 @@
     loading: true/false
   },
   errors: {
-    session: "Incorrect username/password combination",
-    questionForm: "Question body cannot be blank"
+    session: ["Incorrect username/password combination"],
+    questionForm: ["Question body cannot be blank"]
   },
   session: {currentUserId: 25 }
 }
