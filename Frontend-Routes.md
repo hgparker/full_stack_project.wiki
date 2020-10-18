@@ -8,6 +8,7 @@
 + `/questions`
   + `QuestionIndex`
     + `QuestionIndexItem`
++ `/questions/ask`
 + `/questions/:questionId`
   + `AnswerIndex`
     + `AnswerIndexItem`
