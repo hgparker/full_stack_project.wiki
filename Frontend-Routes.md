@@ -1,11 +1,10 @@
 ## Frontend Routes
 
-+ `/`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `UserForm`
-+ `/questions`
++ `/`
   + `QuestionIndex`
     + `QuestionIndexItem`
 + `/questions/ask`
