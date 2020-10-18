@@ -63,7 +63,7 @@
   },
   errors: {
     session: ["Incorrect username/password combination"],
-    questionForm: ["Question body cannot be blank"]
+    question: ["Question body cannot be blank"]
   },
   session: {currentUserId: 25 }
 }
