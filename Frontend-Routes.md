@@ -15,3 +15,4 @@
         + `CommentIndexItem`
       + `AddCommentForm`
   + `AddAnswerForm`
++ `/questions/:questionId/edit'
