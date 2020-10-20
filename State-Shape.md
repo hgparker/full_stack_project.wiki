@@ -17,6 +17,7 @@
         title: "...",
         body: "...",
         authorId: 11,
+        answers: [1, 2]
       }
     },
     answers: {
