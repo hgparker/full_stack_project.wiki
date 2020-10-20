@@ -27,7 +27,7 @@ Note: (a) the interpretation of index as get all may be controversial; a differe
 Note: (a) there is no general index for answers -- rather, the index is up to question; (b) there is no show for answers (or for comments), for there is no use-case in which only a1 to q1 would be required, and not also a2 to q1, a3 to q1, etc. -- if we need a1-ak to q1, why not fetch them all at once? This is what the questions show does -- it gets all answers and all comments to those answers.
 
 ### `answers`
-+ `POST /api/questions/:id/answers` - creates an answer to a specific question
++ `POST /api/answers` - creates an answer to a specific question
 + `PATCH /api/answers/:id` - updates a specific answer
 + `DELETE /api/answers/:id/answers` - deletes an answer
 
