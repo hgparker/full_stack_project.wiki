@@ -59,3 +59,20 @@
 
 - `user_id` references `users`
 - `answer_id` references `answers`
+
+## `votes`
+
+| column name     | data type | details                       |
+| :-----------    | :-------:| :----------------------------- |
+| `id`            | integer  | not null, primary key          |
+| `user_id`       | integer  | not null, indexed, foreign key |
+| `voteable_id`   | integer  | not null, indexed, foreign key |
+| `voteable_type` | string   | not null		   	      |
+| `vote_direction`| integer  | not null                       |
+| `created_at`    | datetime | not null                       |
+| `updated_at`    | datetime | not null                       |
+
+- `user_id` references `users`
+- `voteable_id` references `questions` or 'answers'
+- index on `[:voteable_id, :voteable_type, :user_id], unique: true`
+
