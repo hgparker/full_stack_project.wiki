@@ -74,5 +74,6 @@
 
 - `user_id` references `users`
 - `voteable_id` references `questions` or 'answers'
+- index on [:voteable_id, :voteable_type] (?)
 - index on `[:voteable_id, :voteable_type, :user_id], unique: true`
 
