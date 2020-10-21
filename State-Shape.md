@@ -47,6 +47,15 @@
         body: "...",
         authorId: 12,
       },
+    }
+    votes: {
+      1: {
+        id: 1,
+        user_id : 33,
+        voteable_id: 2,
+        voteable_type: "question",
+        vote_direction: -1
+        }
     },
     users: {
       11: {
