@@ -6,8 +6,6 @@
 
 ## API Endpoints
 
-Note: (a) no user index...we don't need it or want it (as yet).
-
 ### `users`
 + `POST /api/users` - create account
 
@@ -15,11 +13,11 @@ Note: (a) no user index...we don't need it or want it (as yet).
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-Note: (a) the interpretation of index as get all may be controversial; a different option would be to constrain by some form of relevance, recent questions, a sampling, etc; (b) I've included delete provisionally and not included update -- perhaps one or both of these decisions should be reversed.
+Note: (a) the interpretation of index as get all may be controversial; a different option would be to constrain by some form of relevance, recent questions, a sampling, etc; (b) The api/question GET is the big one -- 
 
 ### `questions`
-+ `GET /api/questions` - gets all questions
-+ `GET /api/questions/:id` - get a specific question
++ `GET /api/questions` - gets all questions and their votes
++ `GET /api/questions/:id` - get a specific question, its votes, all answers to it, and all votes for those answers
 + `POST /api/questions` - creates a question
 + `DELETE /api/questions/:id` - delete a question
 + `PATCH /api/questions/:id` - update a question
@@ -29,9 +27,15 @@ Note: (a) there is no general index for answers -- rather, the index is up to qu
 ### `answers`
 + `POST /api/answers` - creates an answer to a specific question
 + `PATCH /api/answers/:id` - updates a specific answer
-+ `DELETE /api/answers/:id/answers` - deletes an answer
++ `DELETE /api/answers/:id` - deletes an answer
+
+
+### 'votes'
++ `POST /api/upvotes` - either destroys downvote or creates upvote
++ `POST /api/downvotes` - either destroys upvote or creates downvote
 
 Note: (a) comments are up to answer; (b)/(c) as above, mutatis mutandis; (d) note the simplified routing as opposed to doubly nested -- I assume that's better.
+
 
 ### `comments`
 + `POST /api/answers/:id/comments` - creates a comment to a specific answer
