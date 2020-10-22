@@ -31,8 +31,7 @@ Note: (a) there is no general index for answers -- rather, the index is up to qu
 
 
 ### 'votes'
-+ `POST /api/upvotes` - either destroys downvote or creates upvote
-+ `POST /api/downvotes` - either destroys upvote or creates downvote
++ 'POST /api/votes' -- enter vote which is complicatedly processed, returns new entry-slice
 
 Note: (a) comments are up to answer; (b)/(c) as above, mutatis mutandis; (d) note the simplified routing as opposed to doubly nested -- I assume that's better.
 
