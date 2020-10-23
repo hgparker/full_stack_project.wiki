@@ -34,28 +34,21 @@
         authorId: 12,
       },
     },
-    comments: {
-      1: {
-        id: 1,
-        answerId: 9,
-        body: "...",
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        answerId: 9,
-        body: "...",
-        authorId: 12,
-      },
-    }
     votes: {
       1: {
         id: 1,
         user_id : 33,
-        voteable_id: 2,
-        voteable_type: "question",
+        votable_id: 2,
+        votable_type: "Question",
         vote_direction: -1
-        }
+        },
+      2: {
+        id: 2,
+        user_id: 33,
+        votable_id: 3,
+        votable_type: "Answer",
+        vote_direction: 1
+      }
     },
     users: {
       11: {
