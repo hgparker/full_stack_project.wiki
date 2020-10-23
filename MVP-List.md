@@ -17,7 +17,7 @@ MVPs are the features necessary for a minimum viable product. Stack Overflow all
 (4) Users can answer questions that show up on  site. (8/15/2020)
 * Answers visible (done)
 * Add Answer Form (done)
-* Delete Answer Button (not future)
+* Delete Answer Button (future)
 * Edit Answer Button and Form (future)
 
 (5) Users can upvote/downvote answers to questions. (8/15/2020)
