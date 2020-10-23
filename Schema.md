@@ -52,8 +52,8 @@
 | :-----------    | :-------:| :----------------------------- |
 | `id`            | integer  | not null, primary key          |
 | `user_id`       | integer  | not null, indexed, foreign key |
-| `voteable_id`   | integer  | not null, indexed, foreign key |
-| `voteable_type` | string   | not null		   	      |
+| `votable_id`    | integer  | not null, indexed, foreign key |
+| `votable_type`  | string   | not null		   	      |
 | `vote_direction`| integer  | not null                       |
 | `created_at`    | datetime | not null                       |
 | `updated_at`    | datetime | not null                       |
