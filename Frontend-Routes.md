@@ -11,8 +11,5 @@
 + `/questions/:questionId`
   + `AnswerIndex`
     + `AnswerIndexItem`
-      + `CommentIndex`
-        + `CommentIndexItem`
-      + `AddCommentForm`
   + `AddAnswerForm`
 + `/questions/:questionId/edit'
