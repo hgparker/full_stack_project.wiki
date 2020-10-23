@@ -23,7 +23,7 @@ MVPs are the features necessary for a minimum viable product. Stack Overflow all
 (5) Users can upvote/downvote answers to questions. (8/15/2020)
 * Vote display (done)
 * Vote functionality (done)
-* Vote sorting (future)
+* Vote sorting (done)
 
 (6) Search function over questions (8/16/2020 (future)
 
