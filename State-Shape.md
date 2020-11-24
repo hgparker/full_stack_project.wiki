@@ -68,6 +68,11 @@
     session: ["Incorrect username/password combination"],
     question: ["Question body cannot be blank"]
   },
-  session: {currentUserId: 25 }
+  session: {
+    answers: {
+       currentAnswerId: 99,
+       currentAnswerMode: "view"
+    },
+    currentUserId: 25 }
 }
 ```
