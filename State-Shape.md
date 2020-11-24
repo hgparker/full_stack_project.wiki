@@ -69,7 +69,7 @@
     question: ["Question body cannot be blank"]
   },
   session: {
-    answers: {
+    answer: {
        currentAnswerId: 99,
        currentAnswerMode: "view"
     },
