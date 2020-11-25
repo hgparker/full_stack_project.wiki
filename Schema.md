@@ -58,7 +58,7 @@
 | `updated_at` | datetime  | not null                       |
 
 - `user_id` references `users`
-- `answer_id` references `questions`
+- `answer_id` references `answers`
 - index on `[:answer, :user_id], unique: true`
 
 
