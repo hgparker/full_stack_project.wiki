@@ -1,4 +1,4 @@
-# Schema (adapted from template)
+# Schema
 
 ## `users`
 
@@ -45,6 +45,22 @@
 - `user_id` references `users`
 - `question_id` references `questions`
 - index on `[:question_id, :user_id], unique: true`
+
+## `comments`
+
+| column name  | data type | details                        |
+| :----------- | :-------: | :----------------------------- |
+| `id`         |  integer  | not null, primary key          |
+| `user_id`    |  integer  | not null, indexed, foreign key |
+| `answer_id`  |  integer  | not null, indexed, foreign key |
+| `body`       |  text     | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `user_id` references `users`
+- `answer_id` references `questions`
+- index on `[:answer, :user_id], unique: true`
+
 
 ## `votes`
 
