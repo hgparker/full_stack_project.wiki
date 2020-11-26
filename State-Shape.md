@@ -74,6 +74,7 @@
        currentAnswerMode: "view"
     },
     comment: {
+       currentAnswerId: 99,
        currentCommentId: 89,
        currentCommentMode: "post"
     }
