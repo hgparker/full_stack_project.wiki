@@ -73,6 +73,10 @@
        currentAnswerId: 99,
        currentAnswerMode: "view"
     },
+    comment: {
+       currentCommentId: 89,
+       currentCommentMode: "post"
+    }
     user: {currentUserId: 25}
   }
 }
